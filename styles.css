@@ -3,7 +3,7 @@
 .not-found{min-height:100svh;display:grid;place-items:center;text-align:center}.not-found p:not(.eyebrow){max-width:480px;line-height:1.6;color:#c9d5d9;margin:24px auto 32px}.not-found .button{margin:6px}
 .launcher-button .launcher-icon{width:22px!important;height:22px!important;font:inherit;transition:opacity .2s,transform .25s}.launcher-button .launcher-close{position:absolute;font:400 29px Arial;opacity:0;transform:rotate(-45deg);transition:opacity .2s,transform .25s}.contact-launcher[data-expanded=true] .launcher-button .launcher-icon{opacity:0;transform:scale(.7)}.contact-launcher[data-expanded=true] .launcher-button .launcher-close{opacity:1;transform:rotate(45deg)}
 .brand img{width:220px;height:58px}.site-header .brand img{width:220px;height:58px}@media(max-width:760px){.site-header .brand img{width:185px;height:48px}}
-.brand img{mix-blend-mode:screen}
+
 :root{--orange:#c9440c}
 .site-header .brand img{object-fit:contain;object-position:left center}
 .cookie-dialog{max-height:calc(100svh - 32px);overflow:auto}
