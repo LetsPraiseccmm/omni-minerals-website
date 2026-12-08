@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-# Production domain: omniminerals.co.zm
-Sitemap: https://omniminerals.co.zm/sitemap.xml
+# Production domain: www.omniminerals.co.zm
+Sitemap: https://www.omniminerals.co.zm/sitemap.xml
